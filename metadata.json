@@ -1,0 +1,6 @@
+{
+  "name": "BTS Express — Topshirish punktini tanlang",
+  "description": "Andijon viloyati bo'ylab BTS Express topshirish punktlarini interaktiv xaritadan qidirish va tanlash ilovasi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
